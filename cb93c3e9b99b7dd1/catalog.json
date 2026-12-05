@@ -2,6 +2,17 @@
   "format": 1,
   "themes": [
     {
+      "id": "arcade_cabinet",
+      "name": "Arcade Cabinet",
+      "version": 1,
+      "minEngine": 2,
+      "tier": "pro",
+      "pack": "packs/arcade_cabinet-1.zip",
+      "sha256": "a5bb2732595cbc856d2fba82e0b117b1bf36fe77e85b5485d1b16c4a5f440f45",
+      "size": 134396,
+      "thumb": "packs/arcade_cabinet-1.png"
+    },
+    {
       "id": "cobalt_backlit",
       "name": "Cobalt Backlit",
       "version": 1,
