@@ -4,13 +4,13 @@
     {
       "id": "arcade_cabinet",
       "name": "Arcade Cabinet",
-      "version": 1,
+      "version": 2,
       "minEngine": 2,
       "tier": "pro",
-      "pack": "packs/arcade_cabinet-1.zip",
-      "sha256": "a5bb2732595cbc856d2fba82e0b117b1bf36fe77e85b5485d1b16c4a5f440f45",
+      "pack": "packs/arcade_cabinet-2.zip",
+      "sha256": "23e729bfc719502b61cd48dba5ad36026f0035a162af4d4130556bc4db24d9b5",
       "size": 134396,
-      "thumb": "packs/arcade_cabinet-1.png"
+      "thumb": "packs/arcade_cabinet-2.png"
     },
     {
       "id": "cobalt_backlit",
@@ -35,6 +35,17 @@
       "thumb": "packs/crimson_flip-1.png"
     },
     {
+      "id": "gloss_handheld",
+      "name": "Gloss Handheld",
+      "version": 1,
+      "minEngine": 2,
+      "tier": "pro",
+      "pack": "packs/gloss_handheld-1.zip",
+      "sha256": "f02d2930999cf4d6cec0f536c785a18709ea55d116ca42abd4bcfa1f2a6c34fd",
+      "size": 152842,
+      "thumb": "packs/gloss_handheld-1.png"
+    },
+    {
       "id": "midnight_gold",
       "name": "Midnight Gold",
       "version": 1,
@@ -44,6 +55,28 @@
       "sha256": "477bfb6e0cf120a3da0e2fab23ce82a2afdc92c39cd3e3b6073ab92a148ac47e",
       "size": 104132,
       "thumb": "packs/midnight_gold-1.png"
+    },
+    {
+      "id": "neon_coast",
+      "name": "Neon Coast",
+      "version": 1,
+      "minEngine": 2,
+      "tier": "pro",
+      "pack": "packs/neon_coast-1.zip",
+      "sha256": "84d14f559510b67877779dfc7266252acef5a1123b45e17dc8180f980add75b1",
+      "size": 183466,
+      "thumb": "packs/neon_coast-1.png"
+    },
+    {
+      "id": "pocket_mono",
+      "name": "Pocket Mono",
+      "version": 1,
+      "minEngine": 2,
+      "tier": "pro",
+      "pack": "packs/pocket_mono-1.zip",
+      "sha256": "659a0db006922b17f42827e8a26a6d033c6c333df643c87e678548d78a03f947",
+      "size": 144109,
+      "thumb": "packs/pocket_mono-1.png"
     },
     {
       "id": "retro_keypad",
